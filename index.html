@@ -1,603 +1,428 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Lagom Decor — الشياكة في البساطة | تشطيب من الطوب للمفتاح</title>
-<meta name="description" content="Lagom Decor — تشطيب متكامل من الطوب للمفتاح للفلل والشقق والمحلات، تصميم داخلي وخارجي وواجهات وجبس، بإيد م. هادي أشرف. المقر بورسعيد والشغل في جميع أنحاء مصر.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lagom Decor لاجوم ديكور — تشطيب من الطوب للمفتاح | بورسعيد</title>
+<meta name="description" content="Lagom Decor للتشطيب والديكور: شقق وفلل ومحلات من الطوب للمفتاح، واجهات ومداخل وبوابات، جبس بورد وديكور داخلي. بورسعيد وبنشتغل في كل مصر. اطلب سعر مشروعك على واتساب.">
+<meta property="og:title" content="Lagom Decor — تشطيب من الطوب للمفتاح">
+<meta property="og:description" content="الشياكة في البساطة — تشطيب شقق وفلل ومحلات، واجهات ومداخل، جبس بورد وديكور داخلي. From vision to reality.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Lagom Decor — الشياكة في البساطة">
-<meta property="og:description" content="تشطيب من الطوب للمفتاح بإيد مهندس بينفّذ بنفسه. We don't just decorate spaces. We create feelings.">
-<meta property="og:image" content="https://ahmad-muhamma.github.io/lagom-decor-demo/assets/og-cover.jpg?v=4">
-<meta property="og:image:type" content="image/jpeg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Lagom Decor — الشياكة في البساطة">
+<meta property="og:image" content="https://ahmad-muhamma.github.io/lagom-decor-demo/assets/og-cover.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Lagom Decor — الشياكة في البساطة">
-<meta name="twitter:description" content="تشطيب من الطوب للمفتاح بإيد مهندس بينفّذ بنفسه.">
-<meta name="twitter:image" content="https://ahmad-muhamma.github.io/lagom-decor-demo/assets/og-cover.jpg?v=4">
-<meta property="og:url" content="https://ahmad-muhamma.github.io/lagom-decor-demo/">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<link rel="icon" href="assets/favicon.png">
+<link rel="preload" as="image" href="assets/hero-living.webp" fetchpriority="high">
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/rubik-700.woff2" crossorigin>
 <style>
-:root{
-  --ink:#211a13; --ink2:#4a3f31; --paper:#faf6ef; --sand:#f1e8da; --line:#e2d5bf;
-  --gold:#b98a4b; --gold2:#d3ab6d; --dark:#171208; --dark2:#221a0e;
-  --wa:#25d366; --r:18px; --shadow:0 24px 60px rgba(33,26,19,.16);
-}
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{font-family:'Almarai',sans-serif;background:var(--paper);color:var(--ink);line-height:1.85;overflow-x:hidden}
-img{max-width:100%;display:block}
+@font-face{font-family:Rubik;src:url(assets/fonts/rubik-400.woff2)format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Rubik;src:url(assets/fonts/rubik-500.woff2)format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:Rubik;src:url(assets/fonts/rubik-700.woff2)format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:Rubik;src:url(assets/fonts/rubik-800.woff2)format("woff2");font-weight:800;font-display:swap}
+:root{--ivory:#faf7f0;--paper:#fffdf8;--ink:#1c1710;--char:#221b12;--mut:#71634f;--brass:#b3862e;--brass-d:#8f6a1f;--brass-l:#e3c07a;--line:#e9dfcc;--radius:24px;--shadow:0 24px 60px rgba(70,50,15,.15)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{font-family:Rubik,system-ui,sans-serif;background:var(--ivory);color:var(--ink);line-height:1.85;overflow-x:hidden}
+img{display:block;max-width:100%}
 a{color:inherit;text-decoration:none}
-.en{font-family:'Cormorant Garamond',serif;letter-spacing:.14em}
-.wrap{width:min(1180px,92%);margin-inline:auto}
-::selection{background:var(--gold);color:#fff}
-.notice{background:var(--dark);color:#e9dcc3;text-align:center;font-size:.82rem;padding:.5rem 1rem;position:relative;z-index:60}
-.notice b{color:var(--gold2)}
-header{position:sticky;top:0;z-index:50;background:rgba(250,246,239,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-.hbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.65rem 0}
-.brand{display:flex;align-items:center;gap:.7rem}
-.mark{width:44px;height:44px;border:1.5px solid var(--gold);display:grid;place-items:center;font-family:'Cormorant Garamond',serif;font-size:1.5rem;color:var(--gold);background:var(--dark)}
-.brand .bn{font-family:'Cormorant Garamond',serif;font-size:1.35rem;letter-spacing:.34em;line-height:1.1;color:var(--ink)}
-.brand .bs{font-size:.72rem;color:var(--ink2)}
-.hleft{display:flex;align-items:center;gap:.6rem}
-.callbtn{border:1px solid var(--gold);color:var(--ink);border-radius:999px;padding:.42rem 1.1rem;font-weight:700;font-size:.9rem;transition:.25s}
-.callbtn:hover{background:var(--gold);color:#fff}
-.burger{width:46px;height:46px;border-radius:50%;border:1px solid var(--gold);background:transparent;cursor:pointer;display:grid;place-content:center;flex:none}
-.burger span{display:block;width:20px;height:2px;background:var(--ink);margin:2.5px 0;transition:.3s}
-.burger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
-.burger.open span:nth-child(2){opacity:0}
-.burger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
-nav.menu{position:fixed;inset:0;z-index:49;background:rgba(23,18,8,.97);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.4rem;opacity:0;pointer-events:none;transition:.4s}
-nav.menu.open{opacity:1;pointer-events:auto}
-nav.menu a{color:#f3e9d6;font-size:clamp(1.5rem,5vw,2.2rem);font-weight:800;padding:.35rem 1rem;transition:.25s}
-nav.menu a:hover{color:var(--gold2)}
-nav.menu .mfoot{margin-top:1.6rem;font-size:.9rem;color:#c9b896}
-.hero{position:relative;min-height:calc(100svh - 118px);display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--dark)}
-.slide{position:absolute;inset:0;opacity:0;transition:opacity 1.6s ease}
-.slide.on{opacity:1}
-.slide img{width:100%;height:100%;object-fit:cover;transform:scale(1.02);transition:transform 8s ease}
-.slide.on img{transform:scale(1.09)}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(23,18,8,.34) 0%,rgba(23,18,8,.08) 38%,rgba(23,18,8,.72) 82%,rgba(23,18,8,.92) 100%)}
-.hero-in{position:relative;z-index:2;width:min(1180px,92%);margin-inline:auto;padding:7rem 0 2.4rem}
-.kicker{color:var(--gold2);font-size:.85rem;letter-spacing:.32em;text-transform:uppercase;margin-bottom:1rem;direction:ltr;text-align:right}
-.hero h1{font-size:clamp(2.9rem,9vw,6.2rem);font-weight:800;line-height:1.12;text-shadow:0 6px 40px rgba(0,0,0,.45)}
-.hero h1 .g{color:var(--gold2)}
-.hero .tag{direction:ltr;text-align:right;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:clamp(1.05rem,2.6vw,1.5rem);letter-spacing:.06em;color:#f0e3cb;margin:.9rem 0 .4rem}
-.hero p.lead{max-width:640px;font-size:clamp(1rem,2.4vw,1.18rem);color:#f5ecdb;font-weight:300}
-.cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.7rem}
-.btn{display:inline-flex;align-items:center;gap:.5rem;border-radius:999px;padding:.85rem 1.9rem;font-weight:800;font-size:1.02rem;transition:.25s;border:1px solid transparent;cursor:pointer;font-family:inherit}
-.btn-gold{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#1d1508;box-shadow:0 14px 34px rgba(185,138,75,.4)}
-.btn-gold:hover{transform:translateY(-2px)}
-.btn-ghost{border-color:rgba(255,255,255,.65);color:#fff;background:rgba(23,18,8,.25);backdrop-filter:blur(6px)}
-.btn-ghost:hover{border-color:#fff;background:rgba(23,18,8,.45)}
-.hero-meta{display:flex;flex-wrap:wrap;gap:.5rem 2.2rem;margin-top:2.4rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.28);font-size:.95rem;color:#eadfc8}
-.hero-meta b{color:#fff}
-.dots{position:absolute;z-index:3;bottom:1.4rem;left:4%;display:flex;gap:.45rem}
-.dots i{width:26px;height:3px;background:rgba(255,255,255,.35);border-radius:2px;transition:.4s}
-.dots i.on{background:var(--gold2);width:42px}
-section{padding:5.2rem 0}
-.sec-head{max-width:760px;margin-bottom:2.6rem}
-.sec-num{font-family:'Cormorant Garamond',serif;color:var(--gold);letter-spacing:.3em;font-size:.95rem}
-.sec-head h2{font-size:clamp(1.9rem,5vw,3rem);font-weight:800;line-height:1.35;margin:.4rem 0 .6rem}
-.sec-head p{color:var(--ink2);font-size:1.05rem}
-.reveal{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
+.wrap{max-width:1240px;margin:auto;padding-inline:20px}
+.notice{background:var(--ink);color:#f1e7d2;text-align:center;font-size:.86rem;padding:9px 16px;line-height:1.7}
+.notice b{color:var(--brass-l)}
+header{position:sticky;top:0;z-index:60;background:rgba(250,247,240,.93);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:10px}
+.brand{display:flex;align-items:center;gap:12px;min-height:56px}
+.mark{width:52px;height:52px;flex:none;border-radius:16px;background:linear-gradient(145deg,#2b2113,#171208);color:var(--brass-l);display:grid;place-items:center;font-weight:800;font-size:1.55rem;letter-spacing:.02em;border:1px solid #4a3a1c}
+.brand .t1{font-weight:800;font-size:1.28rem;line-height:1.2;letter-spacing:.01em}
+.brand .t2{white-space:nowrap;font-size:.74rem;color:var(--mut);line-height:1.35}
+.burger{width:52px;height:52px;border:1.5px solid var(--ink);border-radius:16px;background:var(--paper);font-size:1.35rem;cursor:pointer;flex:none;color:var(--ink)}
+nav.menu{display:none;border-top:1px solid var(--line);padding:14px 0 20px}
+nav.menu.open{display:grid;gap:4px}
+nav.menu a{padding:12px 14px;border-radius:14px;font-weight:500;min-height:48px;display:flex;align-items:center}
+nav.menu a:hover{background:#f2e9d6}
+.hero{position:relative;min-height:92svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--char)}
+.slides{position:absolute;inset:0}
+.slides img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.5s ease;transform:scale(1.03)}
+.slides img.on{opacity:1}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(20,15,7,.9) 0%,rgba(20,15,7,.48) 48%,rgba(20,15,7,.1) 78%)}
+.hero-in{position:relative;z-index:2;padding-block:110px 52px;width:100%}
+.kicker{letter-spacing:.2em;font-size:.78rem;font-weight:700;color:var(--brass-l);text-transform:uppercase}
+.hero h1{font-size:clamp(2.55rem,8vw,5.1rem);font-weight:800;line-height:1.2;max-width:13ch;margin-block:14px}
+.hero h1 em{font-style:normal;color:var(--brass-l)}
+.hero p{max-width:58ch;font-size:1.08rem;color:#f3ead9}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.chip{border:1px solid rgba(227,192,122,.55);color:#f6ecd7;border-radius:999px;padding:7px 16px;font-size:.9rem;font-weight:500;background:rgba(20,15,7,.35);backdrop-filter:blur(6px)}
+.cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:13px 30px;border-radius:999px;font-weight:700;font-size:1rem;border:1.5px solid transparent;cursor:pointer;font-family:inherit;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-b{background:linear-gradient(145deg,#c99a3f,#a67c26);color:#fff}
+.btn-b:hover{background:var(--brass-d)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.65)}
+.btn-dark{background:var(--ink);color:#fff}
+.dots{display:flex;gap:8px;margin-top:32px}
+.dots span{width:34px;height:4px;border-radius:4px;background:rgba(255,255,255,.35)}
+.dots span.on{background:var(--brass-l)}
+section{padding-block:76px}
+.sec-head{display:flex;align-items:baseline;gap:18px;margin-bottom:14px}
+.num{font-size:2.6rem;font-weight:800;color:transparent;-webkit-text-stroke:1.5px var(--brass);line-height:1}
+.sec-head h2{font-size:clamp(1.9rem,5vw,2.9rem);font-weight:800;line-height:1.25}
+.lead{color:var(--mut);max-width:68ch;margin-bottom:38px;font-size:1.05rem}
+.dark{background:var(--char);color:#f6efe1}
+.dark .lead{color:#cfc0a4}
+.grid{display:grid;gap:26px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
+.dark .card{background:#2c2417;border-color:#453823;color:#f6efe1}
+.card figure{position:relative;cursor:zoom-in}
+.card figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.tag{position:absolute;top:14px;inset-inline-start:14px;background:rgba(22,17,9,.72);color:#fff;font-size:.72rem;padding:4px 12px;border-radius:999px}
+.snum{position:absolute;bottom:14px;inset-inline-end:14px;background:var(--brass);color:#fff;font-weight:800;width:46px;height:46px;border-radius:50%;display:grid;place-items:center}
+.card .body{padding:24px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card h3{font-size:1.45rem;font-weight:800;line-height:1.35}
+.card p{color:var(--mut);flex:1}
+.dark .card p{color:#cfc0a4}
+.card .btn{align-self:flex-start}
+.gallery{display:grid;grid-auto-flow:column;grid-auto-columns:82%;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:14px;scrollbar-width:thin}
+.gallery figure{scroll-snap-align:start;position:relative;cursor:zoom-in}
+.gallery img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--radius)}
+.gallery figcaption{position:absolute;bottom:14px;inset-inline-start:14px;background:rgba(22,17,9,.75);color:#fff;padding:6px 16px;border-radius:999px;font-weight:500;font-size:.92rem}
+.quote{background:linear-gradient(150deg,#2e2414,#171208);color:#f6efe1;border-radius:32px;padding:clamp(26px,5vw,52px)}
+.quote h2{font-size:clamp(1.8rem,5vw,2.7rem);font-weight:800;line-height:1.3}
+.quote p{color:#d6c6a6;margin-block:12px 28px;max-width:62ch}
+form{display:grid;gap:16px}
+label{font-weight:500;font-size:.95rem;display:grid;gap:8px}
+input,select,textarea{font-family:inherit;font-size:1rem;min-height:54px;padding:13px 16px;border-radius:16px;border:1.5px solid #55452a;background:#261d10;color:#fff;width:100%}
+textarea{min-height:96px;resize:vertical}
+.steps{display:grid;gap:18px}
+.step{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+.dark .step{background:#2c2417;border-color:#453823}
+.step .n{font-size:2rem;font-weight:800;color:var(--brass);line-height:1.1}
+.step h3{font-size:1.25rem;margin-block:6px}
+.step p{color:var(--mut)}
+.dark .step p{color:#cfc0a4}
+.about{display:grid;gap:34px;align-items:center}
+.about>figure img{border-radius:var(--radius);aspect-ratio:4/3;object-fit:cover;width:100%;box-shadow:var(--shadow)}
+.slogan{font-size:clamp(1.5rem,4vw,2.1rem);font-weight:800;line-height:1.4}
+.slogan em{font-style:normal;color:var(--brass-d)}
+.en{letter-spacing:.16em;text-transform:uppercase;font-size:.8rem;font-weight:700;color:var(--brass-d);margin-top:8px}
+.values{display:grid;gap:14px;margin-top:26px}
+.value{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:18px 20px}
+.value b{color:var(--brass-d)}
+.own{display:grid;gap:18px}
+.own .card .body{padding:28px}
+.own .ic{font-size:1.9rem;line-height:1}
+.own h3{font-size:1.35rem}
+details{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:6px 22px;margin-bottom:14px}
+summary{cursor:pointer;font-weight:700;font-size:1.08rem;padding-block:16px;min-height:52px}
+details p{color:var(--mut);padding-bottom:18px}
+.contact{display:grid;gap:16px}
+.citem{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:20px 22px;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:72px;color:var(--ink)}
+.citem b{display:block}.citem span{color:var(--mut);font-size:.92rem}
+.citem .go{color:var(--brass-d);font-weight:800;flex:none}
+footer{background:var(--ink);color:#ece0c8;padding-block:52px 104px;text-align:center}
+footer .mark{margin:0 auto 16px;width:72px;height:72px;font-size:2.1rem;border-radius:22px}
+footer .fn{font-weight:800;font-size:1.45rem;color:#fff}
+footer button{background:none;border:0;color:#b3a17e;font-family:inherit;font-size:.95rem;cursor:pointer;margin-top:22px;min-height:44px;padding:10px 18px;text-decoration:underline}
+.wa-float{position:fixed;bottom:18px;left:18px;z-index:70;width:54px;height:54px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 12px 30px rgba(0,0,0,.3)}
+.wa-float svg{width:27px;height:27px;fill:#fff}
+.lightbox,.modal{position:fixed;inset:0;z-index:90;background:rgba(14,11,5,.93);display:none;place-items:center;padding:20px}
+.lightbox.open,.modal.open{display:grid}
+.lightbox figure{text-align:center}
+.lightbox img{max-height:82svh;max-width:94vw;border-radius:18px;margin:auto}
+.lightbox figcaption{color:#f1e7d2;margin-top:14px;font-weight:500}
+.lb-close{position:absolute;top:18px;inset-inline-end:18px;width:52px;height:52px;border-radius:50%;border:0;font-size:1.4rem;cursor:pointer;background:#fff;color:var(--ink)}
+.modal-box{background:var(--paper);border-radius:var(--radius);padding:30px;max-width:520px;width:100%;max-height:90svh;overflow-y:auto}
+.modal-box h3{font-size:1.4rem;margin-bottom:8px}
+.modal-box p{color:var(--mut);margin-bottom:18px;font-size:.95rem}
+.modal-box label{color:var(--ink)}
+.modal-box input[type=text]{background:#fff;color:var(--ink);border-color:var(--line)}
+.modal-box input[type=file]{background:#fff;color:var(--ink);border-color:var(--line);padding:11px 14px}
+.modal-box .row{display:flex;gap:12px;margin-top:14px}
+.modal-box .row .btn{flex:1;padding-inline:16px}
+.added{display:grid;gap:10px;margin-top:14px}
+.added .it{display:flex;align-items:center;gap:12px;border:1px solid var(--line);border-radius:14px;padding:8px 12px}
+.added img{width:56px;height:42px;object-fit:cover;border-radius:8px}
+.added span{flex:1;font-size:.92rem}
+.added button{min-height:44px;min-width:44px;border:1px solid var(--line);background:#fff;border-radius:12px;cursor:pointer;font-family:inherit;color:#a33;font-weight:700}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
 .reveal.in{opacity:1;transform:none}
-.story{background:var(--dark);color:#f3e9d6}
-.story .sec-head p{color:#d8c8a8}
-.story-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center}
-.story-img{border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow);position:relative}
-.story-img img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3.4}
-.story-img figcaption{position:absolute;bottom:0;inset-inline:0;background:linear-gradient(0deg,rgba(23,18,8,.85),transparent);padding:2.2rem 1.2rem .9rem;font-size:.85rem;color:#e9dcc3}
-.story-txt p{margin-bottom:1.1rem;font-weight:300;font-size:1.06rem}
-.story-txt .big{font-size:clamp(1.3rem,3vw,1.7rem);font-weight:800;line-height:1.7;color:#fff}
-.story-txt .big em{color:var(--gold2);font-style:normal}
-.values{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;margin-top:3rem}
-.value{border:1px solid rgba(211,171,109,.35);border-radius:var(--r);padding:1.5rem 1.3rem;background:rgba(255,255,255,.03)}
-.value .vn{font-family:'Cormorant Garamond',serif;color:var(--gold2);font-size:1.1rem;letter-spacing:.2em}
-.value h3{font-size:1.12rem;margin:.35rem 0 .45rem;color:#fff}
-.value p{font-size:.94rem;color:#d8c8a8;font-weight:300}
-.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
-.svc{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;transition:.35s;display:flex;flex-direction:column}
-.svc:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--gold2)}
-.svc .ph{overflow:hidden;aspect-ratio:16/10}
-.svc .ph img{width:100%;height:100%;object-fit:cover;transition:transform .8s ease}
-.svc:hover .ph img{transform:scale(1.07)}
-.svc .bd{padding:1.35rem 1.4rem 1.5rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
-.svc .sn{font-family:'Cormorant Garamond',serif;color:var(--gold);letter-spacing:.24em;font-size:.9rem}
-.svc h3{font-size:1.22rem;font-weight:800}
-.svc p{color:var(--ink2);font-size:.96rem;flex:1}
-.svc .ask{align-self:flex-start;color:var(--gold);font-weight:800;font-size:.95rem;border-bottom:2px solid var(--gold2);padding-bottom:1px}
-.svc .ask:hover{color:var(--ink)}
-.gallery{background:var(--sand)}
-.g-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:210px;gap:1rem}
-.g-item{position:relative;border-radius:var(--r);overflow:hidden;cursor:zoom-in;border:0;padding:0;background:var(--dark);font-family:inherit}
-.g-item img{width:100%;height:100%;object-fit:cover;transition:transform .8s ease}
-.g-item:hover img{transform:scale(1.06)}
-.g-item figcaption{position:absolute;bottom:0;inset-inline:0;text-align:right;background:linear-gradient(0deg,rgba(23,18,8,.82),transparent);color:#f3e9d6;padding:1.8rem 1rem .8rem;font-weight:700;font-size:.98rem}
-.g-item figcaption small{display:block;font-weight:300;font-size:.8rem;color:#d8c8a8}
-.g-wide{grid-column:span 2}.g-tall{grid-row:span 2}
-.capelli{margin-top:1.6rem;background:var(--dark);color:#f3e9d6;border-radius:var(--r);padding:1.8rem;display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between}
-.capelli h3{font-size:1.3rem;color:#fff}
-.capelli p{color:#d8c8a8;font-weight:300;max-width:640px}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
-.step{border-top:2px solid var(--gold2);padding-top:1.2rem}
-.step .n{font-family:'Cormorant Garamond',serif;font-size:2.4rem;color:var(--gold);line-height:1}
-.step h3{font-size:1.15rem;margin:.4rem 0 .35rem}
-.step p{color:var(--ink2);font-size:.96rem}
-.quote{background:var(--dark);color:#f3e9d6}
-.quote .sec-head p{color:#d8c8a8}
-.q-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:start}
-.q-label{font-weight:800;color:#fff;margin:1.3rem 0 .7rem}
-.q-label:first-child{margin-top:0}
-.chips{display:flex;flex-wrap:wrap;gap:.55rem}
-.chip{border:1px solid rgba(211,171,109,.5);background:transparent;color:#f3e9d6;border-radius:999px;padding:.5rem 1.15rem;font-family:inherit;font-size:.96rem;cursor:pointer;transition:.22s}
-.chip:hover{border-color:var(--gold2)}
-.chip.on{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#1d1508;font-weight:800;border-color:transparent}
-.q-card{background:rgba(255,255,255,.04);border:1px solid rgba(211,171,109,.4);border-radius:var(--r);padding:1.7rem;position:sticky;top:96px}
-.q-card h3{color:#fff;font-size:1.2rem;margin-bottom:.8rem}
-.q-msg{background:rgba(23,18,8,.55);border-radius:12px;padding:1.05rem 1.15rem;font-size:.98rem;line-height:1.9;color:#f0e3cb;white-space:pre-line;min-height:118px}
-.q-send{width:100%;justify-content:center;margin-top:1.1rem;background:var(--wa);color:#0b2e18}
-.q-send:hover{transform:translateY(-2px)}
-.q-note{font-size:.85rem;color:#c9b896;margin-top:.8rem;text-align:center}
-.faq details{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;padding:1.05rem 1.3rem}
-.faq summary{font-weight:800;cursor:pointer;font-size:1.04rem;list-style:none;display:flex;justify-content:space-between;gap:1rem}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";color:var(--gold);font-size:1.3rem;line-height:1}
-.faq details[open] summary::after{content:"–"}
-.faq details p{color:var(--ink2);margin-top:.6rem;font-size:.98rem}
-.contact{background:linear-gradient(160deg,var(--dark2),var(--dark));color:#f3e9d6;text-align:center}
-.contact h2{font-size:clamp(2rem,6vw,3.4rem);font-weight:800;color:#fff;line-height:1.4}
-.contact .en-line{direction:ltr;font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--gold2);font-size:1.25rem;margin:.6rem 0 1rem}
-.contact p{color:#d8c8a8;max-width:560px;margin-inline:auto;font-weight:300}
-.c-btns{display:flex;flex-wrap:wrap;gap:.8rem;justify-content:center;margin-top:2rem}
-.c-info{display:flex;flex-wrap:wrap;gap:.6rem 2.4rem;justify-content:center;margin-top:2.2rem;font-size:.98rem;color:#d8c8a8}
-.c-info b{color:#fff}
-.c-info a:hover{color:var(--gold2)}
-footer{background:var(--dark);color:#a8926c;text-align:center;padding:1.6rem 1rem 6.5rem;font-size:.88rem;border-top:1px solid rgba(211,171,109,.25)}
-footer .fb{font-family:'Cormorant Garamond',serif;letter-spacing:.34em;color:#e9dcc3;font-size:1.05rem;margin-bottom:.3rem}
-.wa-float{position:fixed;bottom:1.1rem;left:1.1rem;z-index:55;width:56px;height:56px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 12px 30px rgba(37,211,102,.45);transition:.25s}
-.wa-float:hover{transform:scale(1.08)}
-.wa-float svg{width:29px;height:29px;fill:#fff}
-.lb{position:fixed;inset:0;z-index:80;background:rgba(15,11,5,.95);display:none;align-items:center;justify-content:center;flex-direction:column;gap:1rem;padding:1.2rem}
-.lb.open{display:flex}
-.lb img{max-width:min(1100px,96vw);max-height:80svh;border-radius:12px;object-fit:contain}
-.lb .cap{color:#e9dcc3;font-weight:700}
-.lb button{position:absolute;top:1rem;left:1rem;width:46px;height:46px;border-radius:50%;border:1px solid var(--gold2);background:transparent;color:#fff;font-size:1.2rem;cursor:pointer}
-.admin{position:fixed;inset:0;z-index:85;background:rgba(15,11,5,.9);display:none;align-items:center;justify-content:center;padding:1rem}
-.admin.open{display:flex}
-.admin-box{background:var(--paper);border-radius:var(--r);width:min(520px,100%);max-height:88svh;overflow:auto;padding:1.8rem}
-.admin-box h3{font-size:1.25rem;margin-bottom:.3rem}
-.admin-box .sub{color:var(--ink2);font-size:.9rem;margin-bottom:1.2rem}
-.admin-box label{display:block;font-weight:700;font-size:.92rem;margin:.9rem 0 .3rem}
-.admin-box input,.admin-box textarea{width:100%;border:1px solid var(--line);border-radius:10px;padding:.65rem .9rem;font-family:inherit;font-size:.98rem;background:#fff}
-.admin-actions{display:flex;gap:.6rem;margin-top:1.4rem;flex-wrap:wrap}
-.btn-dark{background:var(--dark);color:#f3e9d6}
-.btn-line{border-color:var(--gold);color:var(--ink);background:transparent}
-.admin-link{display:inline-block;margin-top:.9rem;color:#a8926c;font-size:.85rem;cursor:pointer;background:none;border:0;font-family:inherit}
-.admin-link:hover{color:var(--gold2)}
-@media(max-width:900px){
-  .story-grid,.q-grid{grid-template-columns:1fr}
-  .svc-grid,.steps,.values{grid-template-columns:1fr 1fr}
-  .g-grid{grid-template-columns:1fr 1fr;grid-auto-rows:180px}
-  .q-card{position:static}
-  section{padding:3.8rem 0}
+@media(max-width:480px){.brand .t1{font-size:1.12rem}.brand .t2{font-size:.68rem}}
+@media(min-width:760px){
+ .grid{grid-template-columns:1fr 1fr}
+ .about{grid-template-columns:1.05fr .95fr}
+ .steps{grid-template-columns:repeat(4,1fr)}
+ .own{grid-template-columns:repeat(3,1fr)}
+ .gallery{grid-auto-columns:46%}
+ form{grid-template-columns:1fr 1fr}
+ form .full{grid-column:1/-1}
+ .contact{grid-template-columns:1fr 1fr}
 }
-@media(max-width:560px){
-  .callbtn{display:none}
-  .hero{min-height:calc(100svh - 112px)}
-  .hero-in{padding:4.5rem 0 4.8rem}
-  .hero p.lead{font-size:1rem}
-  .cta .btn{flex:1;justify-content:center;padding:.85rem .6rem;font-size:.98rem}
-  .hero-meta{gap:.35rem 1.4rem;font-size:.88rem;margin-top:1.7rem;padding-left:72px}
-  .hero .tag{font-size:1rem;letter-spacing:.02em}
-  .kicker{font-size:.72rem;letter-spacing:.22em}
-  .svc-grid,.steps,.values{grid-template-columns:1fr}
-  .g-grid{grid-auto-rows:160px}
-  .dots{left:50%;transform:translateX(-50%);bottom:1rem}
-  .brand .bn{font-size:1.12rem}
-}
-@media(prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  .slide{transition:none}.slide img{transition:none;transform:none}
-  .reveal{opacity:1;transform:none;transition:none}
-  *{transition:none!important}
-}
+@media(min-width:1024px){.gallery{grid-auto-columns:31.5%}.grid{grid-template-columns:repeat(3,1fr)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
 </style>
 </head>
 <body>
-
 <div class="notice"><b>عينة تصوّر</b> — صور توضيحية، والموقع النهائي بصور أعمالكم الحقيقية</div>
-
-<header>
-  <div class="wrap hbar">
-    <a class="brand" href="#top" aria-label="Lagom Decor">
-      <span class="mark">L</span>
-      <span><span class="bn">LAGOM</span><br><span class="bs">ديكور وتشطيب · بورسعيد</span></span>
-    </a>
-    <div class="hleft">
-      <a class="callbtn" href="tel:+201229477118">اتصل بينا</a>
-      <button class="burger" id="burger" aria-label="القائمة" aria-expanded="false"><span></span><span></span><span></span></button>
-    </div>
-  </div>
-</header>
-
-<nav class="menu" id="menu" aria-label="أقسام الموقع">
-  <a href="#story">حكايتنا</a>
-  <a href="#services">خدماتنا</a>
-  <a href="#gallery">الأجواء اللي بنعملها</a>
-  <a href="#steps">خطوات الشغل</a>
-  <a href="#quote">اطلب سعر مشروعك</a>
-  <a href="#faq">أسئلة شائعة</a>
-  <a href="#contact">تواصل معانا</a>
-  <div class="mfoot">Lagom Decor — الشياكة في البساطة</div>
-</nav>
-
+<header><div class="wrap">
+ <div class="bar">
+  <a class="brand" href="#top"><span class="mark">L</span><span><span class="t1">Lagom Decor</span><br><span class="t2">لاجوم ديكور · تشطيب وديكور — بورسعيد</span></span></a>
+  <button class="burger" id="burger" aria-label="القائمة" aria-expanded="false">☰</button>
+ </div>
+ <nav class="menu" id="menu">
+  <a href="#services">خدماتنا</a><a href="#gallery">شغلنا</a><a href="#quote">اطلب سعر مشروعك</a><a href="#steps">خطوات الشغل</a><a href="#about">من نحن</a><a href="#ownership">موقعك ولوحة التحكم</a><a href="#faq">أسئلة شائعة</a><a href="#contact">تواصل معانا</a>
+ </nav>
+</div></header>
 <main id="top">
-<div class="hero">
-  <div class="slide on"><img src="assets/hero-living.webp" alt="ريسبشن فاخر بإضاءة مخفية دافئة — صورة توضيحية" fetchpriority="high"></div>
-  <div class="slide"><img src="assets/facade.webp" alt="واجهة فيلا مضيئة وقت الغروب — صورة توضيحية" loading="lazy"></div>
-  <div class="slide"><img src="assets/gypsum.webp" alt="سقف جبس بطبقات وإضاءة مخفية — صورة توضيحية" loading="lazy"></div>
-  <div class="slide"><img src="assets/shop.webp" alt="تشطيب محل تجاري فاخر — صورة توضيحية" loading="lazy"></div>
-  <div class="hero-in">
-    <div class="kicker en">Lagom Decor — From Vision to Reality</div>
-    <h1 id="heroTitle">الشياكة<br><span class="g">في البساطة</span></h1>
-    <div class="tag">We don't just decorate spaces. We create feelings.</div>
-    <p class="lead" id="heroLead">تشطيب متكامل من الطوب للمفتاح للفلل والشقق والمحلات، وتصميم داخلي وخارجي وواجهات وجبس — بإيد مهندس بينفّذ بنفسه، وبيشرح لك كل خطوة قبل ما تصرف جنيه واحد زيادة.</p>
-    <div class="cta">
-      <a class="btn btn-gold" href="#quote">اطلب سعر مشروعك</a>
-    </div>
-    <div class="hero-meta">
-      <span><b>م. هادي أشرف</b> — مهندس ومنفّذ</span>
-      <span>المقر: <b>بورسعيد</b></span>
-      <span>الشغل: <b>جميع أنحاء مصر</b></span>
-    </div>
+<section class="hero" style="padding:0">
+ <div class="slides" id="slides">
+  <img class="on" id="heroImg" src="assets/hero-living.webp" alt="ريسبشن مشطّب بالكامل — صورة توضيحية" width="1280" height="800" fetchpriority="high">
+  <img src="assets/hero-facade.webp" alt="واجهة ومدخل فيلا — صورة توضيحية" width="1280" height="800" loading="lazy">
+  <img src="assets/hero-living2.webp" alt="صالة واسعة بتشطيب فاخر — صورة توضيحية" width="1280" height="800" loading="lazy">
+ </div>
+ <div class="wrap hero-in">
+  <div class="kicker">Lagom Decor · From vision to reality</div>
+  <h1 id="heroTitle">شقتك تخلص من الطوب <em>للمفتاح</em></h1>
+  <p>تشطيب شقق وفلل ومحلات، واجهات ومداخل وبوابات، جبس بورد وديكور داخلي — بذوق هادي وتفاصيل مدروسة، لأن الشياكة في البساطة. We don't just decorate spaces. We create feelings.</p>
+  <div class="chips">
+   <span class="chip">من الطوب للمفتاح</span>
+   <span class="chip">بورسعيد وبنشتغل في كل مصر</span>
+   <span class="chip">مهندس بينفّذ بنفسه</span>
   </div>
-  <div class="dots" id="dots"><i class="on"></i><i></i><i></i><i></i></div>
-</div>
-
-<!-- STORY -->
-<section class="story" id="story">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <div class="sec-num">01 — OUR STORY</div>
-      <h2>بدأت من وهو صغير…<br>جنب والده، في شغل الجبس</h2>
-      <p>حكاية Lagom Decor مش حكاية مكتب بيصمم من بعيد، دي حكاية حرفة اتعلمت بالإيد وكبرت بالهندسة.</p>
-    </div>
-    <div class="story-grid">
-      <figure class="story-img reveal">
-        <img src="assets/ceiling.webp" alt="تفاصيل سقف جبس بإضاءة مخفية — صورة توضيحية" loading="lazy">
-        <figcaption>الجبس عندنا مش ديكور زيادة… ده أصل الحكاية. (صورة توضيحية)</figcaption>
-      </figure>
-      <div class="story-txt reveal">
-        <p class="big">م. هادي أشرف اتعلم الجبس من والده وهو طفل، وكبر فبقى <em>مهندس بينفّذ بنفسه</em> — بيصمم، وبيشرف، وبيقف على الشغل بإيده.</p>
-        <p>عشان كده كل مشروع عندنا بيعدي على عين واحدة مسؤولة من أول رسمة لحد تسليم المفتاح. مفيش وسيط بيضيّع التفاصيل، ومفيش قرار بيتاخد من غير ما يتشرح لك: هنعمل إيه، وليه، وبكام — قبل التنفيذ مش بعده.</p>
-        <p>واسم Lagom نفسه بيقول فلسفتنا: التوازن. لا إفراط يزحم العين، ولا بساطة فقيرة. الشياكة الحقيقية في البساطة المدروسة.</p>
-      </div>
-    </div>
-    <div class="values">
-      <div class="value reveal"><div class="vn">I</div><h3>تنفيذ بإيد المهندس نفسه</h3><p>اللي بيصمم هو اللي بينفّذ وبيشرف، فالتفاصيل اللي اتفقنا عليها هي اللي هتستلمها.</p></div>
-      <div class="value reveal"><div class="vn">II</div><h3>كل خطوة مشروحة قبل ما تتنفذ</h3><p>هتعرف هنعمل إيه وليه وبكام قبل أي خطوة، من غير مفاجآت في نص الشغل.</p></div>
-      <div class="value reveal"><div class="vn">III</div><h3>بساطة مدروسة، مش فقر تفاصيل</h3><p>كل عنصر في المكان له سبب، وكل جنيه بيتصرف في مكانه الصح.</p></div>
-    </div>
+  <div class="cta">
+   <a class="btn btn-b" href="#quote">اطلب سعر مشروعك</a>
+   <a class="btn btn-ghost" href="#services">شوف شغلنا</a>
   </div>
+  <div class="dots" id="dots"><span class="on"></span><span></span><span></span></div>
+ </div>
 </section>
 
-<!-- SERVICES -->
-<section id="services">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <div class="sec-num">02 — SERVICES</div>
-      <h2>من أول طوبة… لحد ما تستلم المفتاح</h2>
-      <p>ست خدمات بتغطي مشروعك كله، أو اختار اللي محتاجه بس. دوس على أي خدمة واسأل عنها على واتساب على طول.</p>
-    </div>
-    <div class="svc-grid">
-      <article class="svc reveal">
-        <div class="ph"><img src="assets/living2.webp" alt="ريسبشن مشطب بالكامل — صورة توضيحية" loading="lazy"></div>
-        <div class="bd"><div class="sn">01</div><h3>تشطيب متكامل من الطوب للمفتاح</h3>
-        <p>فلل وشقق من الهيكل الخرساني لحد آخر لمسة: تأسيسات، محارة، جبس، أرضيات، دهانات ونجارة، بمسؤول واحد عن كل حاجة.</p>
-        <a class="ask" target="_blank" rel="noopener" href="https://wa.me/201090729493?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D9%86%D8%A7%20%D9%85%D9%87%D8%AA%D9%85%20%D8%A8%D8%AA%D8%B4%D8%B7%D9%8A%D8%A8%20%D9%85%D8%AA%D9%83%D8%A7%D9%85%D9%84%20%D9%85%D9%86%20%D8%A7%D9%84%D8%B7%D9%88%D8%A8%20%D9%84%D9%84%D9%85%D9%81%D8%AA%D8%A7%D8%AD.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%D8%9F">اسأل عن الخدمة ←</a></div>
-      </article>
-      <article class="svc reveal">
-        <div class="ph"><img src="assets/bedroom.webp" alt="غرفة نوم هادئة بإضاءة دافئة — صورة توضيحية" loading="lazy"></div>
-        <div class="bd"><div class="sn">02</div><h3>تصميم داخلي وخارجي</h3>
-        <p>تصميم بيتبني على ذوقك وطريقة حياتك في المكان، مش قالب جاهز بيتكرر عند كل عميل.</p>
-        <a class="ask" target="_blank" rel="noopener" href="https://wa.me/201090729493?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D9%86%D8%A7%20%D9%85%D9%87%D8%AA%D9%85%20%D8%A8%D8%AA%D8%B5%D9%85%D9%8A%D9%85%20%D8%AF%D8%A7%D8%AE%D9%84%D9%8A%20%D9%88%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%D8%9F">اسأل عن الخدمة ←</a></div>
-      </article>
-      <article class="svc reveal">
-        <div class="ph"><img src="assets/facade.webp" alt="واجهة ومدخل فيلا — صورة توضيحية" loading="lazy"></div>
-        <div class="bd"><div class="sn">03</div><h3>واجهات وبوابات ومداخل</h3>
-        <p>أول انطباع عن بيتك بيبدأ من الشارع. واجهات ومداخل وبوابات بحضور هادي وفخم في نفس الوقت.</p>
-        <a class="ask" target="_blank" rel="noopener" href="https://wa.me/201090729493?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D9%86%D8%A7%20%D9%85%D9%87%D8%AA%D9%85%20%D8%A8%D8%AA%D8%B4%D8%B7%D9%8A%D8%A8%20%D9%88%D8%A7%D8%AC%D9%87%D8%A9%20%D9%88%D9%85%D8%AF%D8%AE%D9%84.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%D8%9F">اسأل عن الخدمة ←</a></div>
-      </article>
-      <article class="svc reveal">
-        <div class="ph"><img src="assets/gypsum.webp" alt="سقف جبس بطبقات منحنية — صورة توضيحية" loading="lazy"></div>
-        <div class="bd"><div class="sn">04</div><h3>جبس وديكورات داخلية</h3>
-        <p>حرفتنا الأصلية من الطفولة: أسقف وحوائط جبس بإضاءة مخفية مرسومة على مقاس المكان بالمللي.</p>
-        <a class="ask" target="_blank" rel="noopener" href="https://wa.me/201090729493?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D9%86%D8%A7%20%D9%85%D9%87%D8%AA%D9%85%20%D8%A8%D8%B4%D8%BA%D9%84%20%D8%AC%D8%A8%D8%B3%20%D9%88%D8%AF%D9%8A%D9%83%D9%88%D8%B1%D8%A7%D8%AA%20%D8%AF%D8%A7%D8%AE%D9%84%D9%8A%D8%A9.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%D8%9F">اسأل عن الخدمة ←</a></div>
-      </article>
-      <article class="svc reveal">
-        <div class="ph"><img src="assets/shop.webp" alt="تشطيب محل تجاري — صورة توضيحية" loading="lazy"></div>
-        <div class="bd"><div class="sn">05</div><h3>تشطيب محلات تجارية</h3>
-        <p>محلك هو واجهة شغلك. بنجهزه بتجربة بصرية تخلي العميل يحس بالمكان قبل ما يشتري.</p>
-        <a class="ask" target="_blank" rel="noopener" href="https://wa.me/201090729493?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D9%86%D8%A7%20%D9%85%D9%87%D8%AA%D9%85%20%D8%A8%D8%AA%D8%B4%D8%B7%D9%8A%D8%A8%20%D9%85%D8%AD%D9%84%20%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%D8%9F">اسأل عن الخدمة ←</a></div>
-      </article>
-      <article class="svc reveal">
-        <div class="ph"><img src="assets/villa.webp" alt="فيلا مضيئة ليلًا — صورة توضيحية" loading="lazy"></div>
-        <div class="bd"><div class="sn">06</div><h3>تجديد وتطوير أماكن قائمة</h3>
-        <p>مكانك الحالي يقدر يرجع جديد من غير ما تبدأ من الصفر: تجديد مدروس بيحترم اللي موجود ويرفع مستواه.</p>
-        <a class="ask" target="_blank" rel="noopener" href="https://wa.me/201090729493?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D9%86%D8%A7%20%D9%85%D9%87%D8%AA%D9%85%20%D8%A8%D8%AA%D8%AC%D8%AF%D9%8A%D8%AF%20%D9%88%D8%AA%D8%B7%D9%88%D9%8A%D8%B1%20%D9%85%D9%83%D8%A7%D9%86%20%D9%82%D8%A7%D8%A6%D9%85.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%D8%9F">اسأل عن الخدمة ←</a></div>
-      </article>
-    </div>
-  </div>
-</section>
+<section id="services" class="dark"><div class="wrap">
+ <div class="sec-head reveal"><span class="num">01</span><h2>خدماتنا</h2></div>
+ <p class="lead reveal">اختار الخدمة ودوس «اطلب سعر» — هتوصلك رسالة واتساب جاهزة باسم الخدمة، من غير نماذج معقدة. ودوس على أي صورة تكبر.</p>
+ <div class="grid" id="serviceGrid"></div>
+</div></section>
 
-<!-- GALLERY -->
-<section class="gallery" id="gallery">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <div class="sec-num">03 — ATMOSPHERES</div>
-      <h2>أماكن تتحس… قبل ما تتشاف</h2>
-      <p>دي أجواء من نوعية الشغل اللي بنعمله. دوس على أي صورة عشان تكبرها. الصور توضيحية، والموقع النهائي هيكون بصور أعمالنا الحقيقية.</p>
-    </div>
-    <div class="g-grid">
-      <button class="g-item g-wide g-tall reveal" data-cap="ريسبشن بإضاءة مخفية دافئة"><img src="assets/hero-living.webp" alt="ريسبشن — صورة توضيحية" loading="lazy"><figcaption>ريسبشن بإضاءة مخفية<small>تشطيب متكامل · صورة توضيحية</small></figcaption></button>
-      <button class="g-item reveal" data-cap="واجهة ومدخل فيلا"><img src="assets/facade.webp" alt="واجهة فيلا — صورة توضيحية" loading="lazy"><figcaption>واجهة ومدخل<small>صورة توضيحية</small></figcaption></button>
-      <button class="g-item reveal" data-cap="سقف جبس بطبقات منحنية"><img src="assets/gypsum.webp" alt="سقف جبس — صورة توضيحية" loading="lazy"><figcaption>جبس وإضاءة<small>صورة توضيحية</small></figcaption></button>
-      <button class="g-item reveal" data-cap="تشطيب محل تجاري"><img src="assets/shop.webp" alt="محل تجاري — صورة توضيحية" loading="lazy"><figcaption>محلات تجارية<small>صورة توضيحية</small></figcaption></button>
-      <button class="g-item reveal" data-cap="غرفة نوم هادئة"><img src="assets/bedroom.webp" alt="غرفة نوم — صورة توضيحية" loading="lazy"><figcaption>غرف نوم<small>صورة توضيحية</small></figcaption></button>
-      <button class="g-item g-wide reveal" data-cap="فيلا مضيئة ليلًا"><img src="assets/villa.webp" alt="فيلا ليلًا — صورة توضيحية" loading="lazy"><figcaption>فلل وواجهات ليلية<small>صورة توضيحية</small></figcaption></button>
-      <button class="g-item reveal" data-cap="تفاصيل تشطيب محل"><img src="assets/barber.webp" alt="تفاصيل محل — صورة توضيحية" loading="lazy"><figcaption>تفاصيل محلات<small>صورة توضيحية</small></figcaption></button>
-      <button class="g-item reveal" data-cap="سقف جبس كلاسيك"><img src="assets/ceiling.webp" alt="سقف جبس — صورة توضيحية" loading="lazy"><figcaption>أسقف جبس<small>صورة توضيحية</small></figcaption></button>
-    </div>
-    <div class="capelli reveal">
-      <div>
-        <h3>من شغلنا الحديث: تشطيبات محل Capelli</h3>
-        <p>آخر أعمالنا في تشطيب المحلات التجارية. شوف صور الشغل الحقيقي وتفاصيله على صفحاتنا، واسألنا عن مشروعك التجاري.</p>
-      </div>
-      <a class="btn btn-gold" target="_blank" rel="noopener" href="https://www.instagram.com/lagomdecor2020/">شوف الشغل على إنستجرام</a>
-    </div>
-  </div>
-</section>
+<section id="gallery"><div class="wrap">
+ <div class="sec-head reveal"><span class="num">02</span><h2>من أجواء شغلنا</h2></div>
+ <p class="lead reveal">لقطات توضيحية للطابع اللي بنشتغل بيه — والموقع النهائي هيكون بصور أعمالنا الحقيقية. اسحب وشوف، ودوس على أي صورة تكبر.</p>
+ <div class="gallery" id="galleryRow"></div>
+</div></section>
 
-<!-- STEPS -->
-<section id="steps">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <div class="sec-num">04 — PROCESS</div>
-      <h2>من الطوب للمفتاح، في ست خطوات واضحة</h2>
-      <p>هتعرف إحنا فين بالظبط في كل مرحلة، وإيه اللي جاي بعدها.</p>
-    </div>
-    <div class="steps">
-      <div class="step reveal"><div class="n">01</div><h3>معاينة وسماع</h3><p>بنشوف المكان على الطبيعة ونسمع ذوقك واحتياجك وميزانيتك قبل أي رسم.</p></div>
-      <div class="step reveal"><div class="n">02</div><h3>تصميم ومقايسة مفهومة</h3><p>تصميم واضح ومقايسة مفصلة بند بند، تعرف كل جنيه رايح فين قبل ما تبدأ.</p></div>
-      <div class="step reveal"><div class="n">03</div><h3>التأسيسات</h3><p>كهرباء وسباكة وتكييفات بتتأسس صح من الأول، لأن الغلطة هنا بتكلف بعدين.</p></div>
-      <div class="step reveal"><div class="n">04</div><h3>المحارة والجبس</h3><p>أسطح مستوية وأسقف وحوائط جبس مرسومة على مقاس المكان وإضاءته.</p></div>
-      <div class="step reveal"><div class="n">05</div><h3>الأرضيات والدهانات والنجارة</h3><p>الخامات والألوان اللي اتفقنا عليها بتتنفذ وتتراجع قطعة قطعة.</p></div>
-      <div class="step reveal"><div class="n">06</div><h3>التشطيب النهائي وتسليم المفتاح</h3><p>لمسات أخيرة ومراجعة شاملة معاك، وتستلم مكانك جاهز للسكن أو الشغل.</p></div>
-    </div>
-  </div>
-</section>
+<section id="quote" style="padding-top:0"><div class="wrap">
+ <div class="quote reveal">
+  <h2>اطلب سعر مشروعك في دقيقة</h2>
+  <p>قولنا نوع الوحدة ومساحتها ومدينتك، وهيتبعت طلبك على واتساب Lagom Decor برسالة جاهزة فيها كل التفاصيل.</p>
+  <form id="quoteForm">
+   <label>نوع الوحدة
+    <select id="qType" required>
+     <option>شقة</option><option>فيلا</option><option>محل</option><option>واجهة ومدخل</option><option>جبس بورد وديكور</option><option>مشروع متكامل</option>
+    </select></label>
+   <label>المساحة التقريبية
+    <input id="qArea" type="text" placeholder="مثال: 150 متر"></label>
+   <label>المدينة
+    <input id="qCity" type="text" placeholder="مثال: بورسعيد"></label>
+   <label>حالة الوحدة
+    <select id="qState">
+     <option>على الطوب</option><option>نصف تشطيب</option><option>تجديد وتعديل</option><option>لسه بفكّر</option>
+    </select></label>
+   <label class="full">تفاصيل إضافية
+    <textarea id="qDetails" placeholder="أي تفاصيل عن الشغل المطلوب أو الموعد اللي يناسبك للمعاينة"></textarea></label>
+   <button class="btn btn-b full" type="submit" style="width:100%">ابعت طلب السعر على واتساب</button>
+  </form>
+ </div>
+</div></section>
 
-<!-- QUOTE -->
-<section class="quote" id="quote">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <div class="sec-num">05 — REQUEST A QUOTE</div>
-      <h2>أربع اختيارات… ورسالتك جاهزة</h2>
-      <p>اختار نوع مشروعك وحالته ومكانه، وهنجهز لك رسالة واتساب جاهزة تبعتها بضغطة واحدة.</p>
-    </div>
-    <div class="q-grid">
-      <div class="reveal">
-        <div class="q-label">نوع المكان</div>
-        <div class="chips" data-group="type">
-          <button class="chip on">شقة</button><button class="chip">فيلا</button><button class="chip">محل تجاري</button><button class="chip">مكتب أو عيادة</button>
-        </div>
-        <div class="q-label">حالة المكان</div>
-        <div class="chips" data-group="state">
-          <button class="chip on">على الطوب / هيكل</button><button class="chip">نص تشطيب</button><button class="chip">تجديد مكان قائم</button><button class="chip">جبس وديكور بس</button>
-        </div>
-        <div class="q-label">المساحة التقريبية</div>
-        <div class="chips" data-group="area">
-          <button class="chip">أقل من 100 متر</button><button class="chip on">من 100 لـ 200 متر</button><button class="chip">من 200 لـ 400 متر</button><button class="chip">أكتر من 400 متر</button>
-        </div>
-        <div class="q-label">المكان فين؟</div>
-        <div class="chips" data-group="city">
-          <button class="chip on">بورسعيد</button><button class="chip">القاهرة والجيزة</button><button class="chip">الإسكندرية</button><button class="chip">محافظة تانية</button>
-        </div>
-      </div>
-      <div class="q-card reveal">
-        <h3>رسالتك جاهزة للإرسال</h3>
-        <div class="q-msg" id="qMsg"></div>
-        <a class="btn q-send" id="qSend" target="_blank" rel="noopener" href="#">ابعت على واتساب</a>
-        <div class="q-note">الرد بيكون من م. هادي وفريقه، والسعر النهائي بعد المعاينة والمقايسة.</div>
-      </div>
-    </div>
-  </div>
-</section>
+<section id="steps" class="dark"><div class="wrap">
+ <div class="sec-head reveal"><span class="num">03</span><h2>خطوات الشغل</h2></div>
+ <p class="lead reveal">أربع خطوات واضحة من أول مكالمة لحد ما تستلم مفتاحك.</p>
+ <div class="steps">
+  <div class="step reveal"><div class="n">1</div><h3>معاينة وسماع</h3><p>بنعاين المكان على الطبيعة ونسمع احتياجك وذوقك وميزانيتك.</p></div>
+  <div class="step reveal"><div class="n">2</div><h3>تصوّر واتفاق</h3><p>بنرسم لك تصوّر واضح للتشطيب ونحدد الخامات والمراحل قبل أي تنفيذ.</p></div>
+  <div class="step reveal"><div class="n">3</div><h3>تنفيذ مرحلة مرحلة</h3><p>بننفّذ بنفسنا ونتابع معاك أول بأول، من التأسيس لحد اللمسات الأخيرة.</p></div>
+  <div class="step reveal"><div class="n">4</div><h3>تسليم على المفتاح</h3><p>بتستلم مكانك جاهز للسكن أو الشغل، نضيف ومشطّب على ذوقك.</p></div>
+ </div>
+</div></section>
 
-<!-- FAQ -->
-<section class="faq" id="faq">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <div class="sec-num">06 — FAQ</div>
-      <h2>قبل ما تبدأ، اسأل براحتك</h2>
-    </div>
-    <details class="reveal"><summary>بتشتغلوا فين؟</summary><p>مقرنا بورسعيد، وبننفذ مشاريع في جميع أنحاء مصر. ابعتلنا مكان مشروعك على واتساب وهنقولك ترتيبات المعاينة.</p></details>
-    <details class="reveal"><summary>مين اللي هيشرف على شغلي؟</summary><p>م. هادي أشرف بنفسه. هو مهندس ومنفّذ، واتعلم الجبس من والده وهو صغير، فبيشرف على التنفيذ بإيده من أول خطوة لآخر لمسة.</p></details>
-    <details class="reveal"><summary>السعر بيتحدد إزاي؟</summary><p>بعد المعاينة بنعمل تصميم ومقايسة مفصلة بند بند، فتعرف كل جنيه رايح فين قبل ما تبدأ، ومفيش مفاجآت في نص الشغل.</p></details>
-    <details class="reveal"><summary>ينفع أعمل جبس وديكور بس من غير تشطيب كامل؟</summary><p>أيوه، الجبس والديكورات الداخلية خدمة مستقلة عندنا، وهي أصل حرفتنا. اختار «جبس وديكور بس» في طلب السعر فوق وابعت.</p></details>
-    <details class="reveal"><summary>عندي محل وعايز أجهزه، بتشتغلوا تجاري؟</summary><p>أيوه، تشطيب المحلات التجارية من خدماتنا الأساسية، وآخر شغلنا تشطيبات محل Capelli. شوف الصور على إنستجرام @lagomdecor2020.</p></details>
+<section id="about"><div class="wrap">
+ <div class="sec-head reveal"><span class="num">04</span><h2>من نحن</h2></div>
+ <div class="about">
+  <figure class="reveal" data-zoom="assets/svc-villa.webp" data-cap="فيلا بتشطيب خارجي — صورة توضيحية" style="cursor:zoom-in"><img src="assets/svc-villa.webp" alt="فيلا بتشطيب خارجي — صورة توضيحية" width="960" height="720" loading="lazy" decoding="async"></figure>
+  <div class="reveal">
+   <div class="slogan">«الشياكة في <em>البساطة</em>»</div>
+   <div class="en">From vision to reality</div>
+   <p style="color:var(--mut);margin-top:16px">Lagom Decor من بورسعيد، وبنشتغل في كل مصر. المهندس هادي أشرف بينفّذ الشغل بنفسه وبيتابع كل مرحلة، فاللي اتفقت عليه هو اللي بيتنفّذ — من أول طوبة لحد تسليم المفتاح.</p>
+   <div class="values">
+    <div class="value"><b>تنفيذ بإشراف مباشر</b> — مهندس مسؤول عن مشروعك من البداية للنهاية، مش وسيط.</div>
+    <div class="value"><b>ذوق هادي يعيش</b> — تصميم بسيط وشيك يفضل حلو سنين، مش موضة وتعدّي.</div>
+    <div class="value"><b>اتفاق واضح</b> — مراحل وخامات محددة قبل التنفيذ، من غير مفاجآت.</div>
+   </div>
   </div>
-</section>
+ </div>
+</div></section>
 
-<!-- CONTACT -->
-<section class="contact" id="contact">
-  <div class="wrap reveal">
-    <div class="sec-num">07 — CONTACT</div>
-    <h2>عندك مكان في دماغك؟<br>خلينا نحوّله لحقيقة</h2>
-    <div class="en-line">From vision to reality.</div>
-    <p>ابعت صورة المكان أو حتى فكرتك في رسالة واتساب، وهنرد عليك بالخطوة الجاية بوضوح.</p>
-    <div class="c-btns">
-      <a class="btn btn-gold" target="_blank" rel="noopener" href="https://wa.me/201090729493?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D9%86%D8%AF%D9%8A%20%D9%85%D8%B4%D8%B1%D9%88%D8%B9%20%D8%AA%D8%B4%D8%B7%D9%8A%D8%A8%20%D9%88%D8%AD%D8%A7%D8%A8%D8%A8%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84.">كلمنا على واتساب</a>
-      <a class="btn btn-ghost" href="tel:+201229477118">اتصل بينا</a>
-    </div>
-    <div class="c-info">
-      <span>واتساب: <b dir="ltr">01090729493</b></span>
-      <span>تليفون: <b dir="ltr">01229477118</b></span>
-      <span>إنستجرام: <a target="_blank" rel="noopener" href="https://www.instagram.com/lagomdecor2020/"><b>@lagomdecor2020</b></a></span>
-      <span>تيك توك: <a target="_blank" rel="noopener" href="https://www.tiktok.com/@lagomdecor"><b>@lagomdecor</b></a></span>
-      <span>المقر: <b>بورسعيد</b> — والشغل في جميع أنحاء مصر</span>
-    </div>
-  </div>
-</section>
+<section id="ownership" class="dark"><div class="wrap">
+ <div class="sec-head reveal"><span class="num">05</span><h2>موقعك… تحت إيدك وملكك</h2></div>
+ <p class="lead reveal">الموقع النهائي مش صفحة مقفولة عليك: بتتحكم فيه بنفسك، وبياناته ودومينه باسمك.</p>
+ <div class="own">
+  <article class="card reveal"><div class="body"><div class="ic"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#e3c07a" stroke-width="1.7"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M3 17l5-4 4 3 4-4 5 5"/></svg></div><h3>لوحة تحكم للصور</h3><p>تضيف صور أعمالك الجديدة وتشيل القديمة وتعدّل العناوين بنفسك، من غير ما ترجع لأي حد. جرّب النسخة التجريبية من «لوحة تحكم تجريبية» أسفل الصفحة.</p></div></article>
+  <article class="card reveal"><div class="body"><div class="ic"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#e3c07a" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3z"/></svg></div><h3>دومين واستضافة باسمك</h3><p>اسم الموقع والاستضافة بيتسجّلوا باسمك إنت، فالموقع عنوانه ثابت وملكك مهما اتغيّر اللي بيطوّره.</p></div></article>
+  <article class="card reveal"><div class="body"><div class="ic"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#e3c07a" stroke-width="1.7"><circle cx="8" cy="15" r="5"/><path d="M11.5 11.5L21 2M16 7l3 3M13.5 9.5l2.5 2.5"/></svg></div><h3>الموقع ملكك بالكامل</h3><p>بتستلم الموقع كامل بصوره وملفاته، تقدر تعدّل عليه أو تديه لأي مطوّر بعد كده — مفيش حاجة محبوسة عند حد.</p></div></article>
+ </div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+ <div class="sec-head reveal"><span class="num">06</span><h2>أسئلة شائعة</h2></div>
+ <p class="lead reveal">أكتر أسئلة بتجيلنا قبل بداية أي مشروع.</p>
+ <details><summary>السعر بيتحدد إزاي؟</summary><p>حسب المساحة وحالة الوحدة ومستوى التشطيب والخامات. ابعت لنا تفاصيل مشروعك من نموذج طلب السعر أو على واتساب، وهنرد عليك بتصوّر واضح قبل أي اتفاق.</p></details>
+ <details><summary>بتشتغلوا فين؟</summary><p>مقرنا بورسعيد، وبننفّذ مشاريع في كل مصر حسب حجم المشروع وطبيعته.</p></details>
+ <details><summary>بتشطّبوا من الطوب ولا تجديد بس؟</summary><p>الاتنين: تشطيب كامل من الطوب للمفتاح للشقق والفلل والمحلات، وكمان تجديد وتعديل وتشطيب جزئي زي الواجهات والجبس بورد والديكور الداخلي.</p></details>
+ <details><summary>مين اللي بينفّذ الشغل؟</summary><p>المهندس هادي أشرف بينفّذ وبيشرف على الشغل بنفسه، ففيه مسؤول واحد قدامك عن كل مرحلة من المعاينة للتسليم.</p></details>
+ <details><summary>أقدر أعدّل صور الموقع بنفسي بعد ما يخلص؟</summary><p>أيوه، الموقع النهائي فيه لوحة تحكم تضيف وتشيل منها صور أعمالك وتعدّل العناوين بنفسك، والدومين والاستضافة بيكونوا باسمك والموقع ملكك بالكامل.</p></details>
+</div></section>
+
+<section id="contact" class="dark"><div class="wrap">
+ <div class="sec-head reveal"><span class="num">07</span><h2>تواصل معانا</h2></div>
+ <p class="lead reveal">كلمنا واتساب أو تليفون، أو تابع شغلنا على إنستجرام وتيك توك.</p>
+ <div class="contact">
+  <a class="citem" href="https://wa.me/201090729493?text=%D9%85%D8%B3%D8%A7%D8%A1%20%D8%A7%D9%84%D8%AE%D9%8A%D8%B1%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AA%D8%B4%D8%B7%D9%8A%D8%A8%20%D9%85%D8%B4%D8%B1%D9%88%D8%B9" target="_blank" rel="noopener"><span><b>واتساب</b><span dir="ltr">0109 072 9493</span></span><span class="go">كلمنا ←</span></a>
+  <a class="citem" href="tel:+201229477118"><span><b>تليفون</b><span dir="ltr">+20 12 2947 7118</span></span><span class="go">اتصل ←</span></a>
+  <a class="citem" href="https://www.instagram.com/lagomdecor2020" target="_blank" rel="noopener"><span><b>إنستجرام</b><span dir="ltr">@lagomdecor2020</span></span><span class="go">تابعنا ←</span></a>
+  <a class="citem" href="https://www.tiktok.com/@lagomdecor" target="_blank" rel="noopener"><span><b>تيك توك</b><span dir="ltr">@lagomdecor</span></span><span class="go">تابعنا ←</span></a>
+  <div class="citem"><span><b>المقر</b><span>بورسعيد — وبنشتغل في كل مصر</span></span><span class="go">Lagom</span></div>
+  <a class="citem" href="#quote"><span><b>اطلب سعر مشروعك</b><span>نموذج سريع يبعت طلبك واتساب</span></span><span class="go">ابدأ ←</span></a>
+ </div>
+</div></section>
 </main>
-
 <footer>
-  <div class="fb">LAGOM DECOR</div>
-  <div>الشياكة في البساطة — تشطيب من الطوب للمفتاح بإيد م. هادي أشرف</div>
-  <button class="admin-link" id="adminOpen" type="button">لوحة تحكم تجريبية</button>
+ <div class="mark">L</div>
+ <div class="fn">Lagom Decor</div>
+ <div>الشياكة في البساطة · From vision to reality</div>
+ <div style="margin-top:10px">تشطيب شقق وفلل ومحلات · واجهات ومداخل وبوابات · جبس بورد · ديكور داخلي</div>
+ <button id="adminBtn" type="button">لوحة تحكم تجريبية</button>
 </footer>
-
-<a class="wa-float" target="_blank" rel="noopener" aria-label="واتساب Lagom Decor" href="https://wa.me/201090729493?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A8%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AA%D8%B4%D8%B7%D9%8A%D8%A8%20%D9%85%D8%B4%D8%B1%D9%88%D8%B9%D9%8A.">
-<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.4.7 4.7 2 6.7L4 29l7.6-2c1.3.7 2.8 1.1 4.4 1.1 6.6 0 12-5.3 12-11.9S22.6 3 16 3zm0 21.8c-1.5 0-2.9-.4-4.2-1.1l-.3-.2-3.1.8.8-3-.2-.3c-.8-1.3-1.3-2.8-1.3-4.4C7.7 11.1 11.4 7.4 16 7.4s8.3 3.7 8.3 8.3-3.7 9.1-8.3 9.1zm4.6-6.2c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.6.8-.8 1-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.9 2.9 4.6 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3z"/></svg>
-</a>
-
-<div class="lb" id="lb" role="dialog" aria-label="عرض الصورة">
-  <button id="lbClose" aria-label="إغلاق">✕</button>
-  <img id="lbImg" src="" alt="">
-  <div class="cap" id="lbCap"></div>
-</div>
-
-<div class="admin" id="admin" role="dialog" aria-label="لوحة تحكم تجريبية">
-  <div class="admin-box">
-    <h3>لوحة تحكم تجريبية</h3>
-    <p class="sub">دي نسخة تجريبية للعرض بس، التعديلات بتتحفظ على الجهاز ده. في الموقع النهائي اللوحة بتكون مربوطة بقاعدة بيانات على الاستضافة فالتعديل يظهر لكل الزوار.</p>
-    <label for="admTitle">العنوان الرئيسي</label>
-    <input id="admTitle" type="text">
-    <label for="admLead">النص التعريفي في أول الموقع</label>
-    <textarea id="admLead" rows="3"></textarea>
-    <div class="admin-actions">
-      <button class="btn btn-dark" id="admSave" type="button">حفظ وعرض</button>
-      <button class="btn btn-line" id="admReset" type="button">رجوع للأصلي</button>
-      <button class="btn btn-line" id="admClose" type="button">إغلاق</button>
-    </div>
+<a class="wa-float" href="https://wa.me/201090729493?text=%D9%85%D8%B3%D8%A7%D8%A1%20%D8%A7%D9%84%D8%AE%D9%8A%D8%B1%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AA%D8%B4%D8%B7%D9%8A%D8%A8%20%D9%85%D8%B4%D8%B1%D9%88%D8%B9" target="_blank" rel="noopener" aria-label="واتساب Lagom Decor">
+<svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg></a>
+<div class="lightbox" id="lightbox" role="dialog" aria-label="صورة مكبرة"><button class="lb-close" id="lbClose" aria-label="إغلاق">✕</button><figure><img id="lbImg" alt="صورة مكبرة — صورة توضيحية"><figcaption id="lbCap"></figcaption></figure></div>
+<div class="modal" id="adminModal" role="dialog" aria-label="لوحة تحكم تجريبية">
+ <div class="modal-box">
+  <h3>لوحة تحكم تجريبية</h3>
+  <p>دي نسخة تجريبية لعرض الفكرة بس: تعديلاتك بتتحفظ على جهازك إنت فقط. في الموقع النهائي اللوحة بتكون على الاستضافة بقاعدة بيانات، فأي صورة تضيفها أو تشيلها بتظهر لكل الزوار — والدومين والاستضافة باسمك.</p>
+  <label>عنوان الواجهة<input id="adminTitle" type="text"></label>
+  <label style="margin-top:14px">صورة الواجهة الأولى<input id="adminHeroImg" type="file" accept="image/*"></label>
+  <label style="margin-top:14px">إضافة صورة للمعرض<input id="adminGalImg" type="file" accept="image/*"></label>
+  <label style="margin-top:14px">عنوان الصورة الجديدة<input id="adminGalCap" type="text" placeholder="مثال: تشطيب شقة — بورسعيد"></label>
+  <div class="added" id="addedList"></div>
+  <div class="row">
+   <button class="btn btn-b" id="adminSave" type="button">حفظ</button>
+   <button class="btn btn-dark" id="adminClose" type="button">إغلاق</button>
   </div>
+  <div class="row"><button class="btn" id="adminReset" type="button" style="border-color:var(--line);background:#fff">استرجاع النسخة الأصلية</button></div>
+ </div>
 </div>
-
 <script>
-(function(){
-  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-  /* hero slideshow */
-  var slides=[].slice.call(document.querySelectorAll('.slide'));
-  var dots=[].slice.call(document.querySelectorAll('#dots i'));
-  var cur=0;
-  if(!reduced && slides.length>1){
-    setInterval(function(){
-      slides[cur].classList.remove('on'); dots[cur].classList.remove('on');
-      cur=(cur+1)%slides.length;
-      slides[cur].classList.add('on'); dots[cur].classList.add('on');
-    },6000);
-  }
-
-  /* menu */
-  var burger=document.getElementById('burger'), menu=document.getElementById('menu');
-  function toggleMenu(force){
-    var open = typeof force==='boolean' ? force : !menu.classList.contains('open');
-    menu.classList.toggle('open',open);
-    burger.classList.toggle('open',open);
-    burger.setAttribute('aria-expanded',open);
-    document.body.style.overflow = open ? 'hidden' : '';
-  }
-  burger.addEventListener('click',function(){toggleMenu();});
-  menu.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){toggleMenu(false);});});
-
-  /* reveal on scroll */
-  var io=new IntersectionObserver(function(es){
-    es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} });
-  },{threshold:.12});
-  document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
-
-  /* lightbox */
-  var lb=document.getElementById('lb'), lbImg=document.getElementById('lbImg'), lbCap=document.getElementById('lbCap');
-  document.querySelectorAll('.g-item').forEach(function(item){
-    item.addEventListener('click',function(){
-      var img=item.querySelector('img');
-      lbImg.src=img.src; lbImg.alt=img.alt;
-      lbCap.textContent=item.getAttribute('data-cap')+' — صورة توضيحية';
-      lb.classList.add('open'); document.body.style.overflow='hidden';
-    });
-  });
-  function closeLb(){ lb.classList.remove('open'); document.body.style.overflow=''; }
-  document.getElementById('lbClose').addEventListener('click',closeLb);
-  lb.addEventListener('click',function(e){ if(e.target===lb) closeLb(); });
-
-  /* quote builder */
-  var state={type:'شقة',state:'على الطوب / هيكل',area:'من 100 لـ 200 متر',city:'بورسعيد'};
-  var qMsg=document.getElementById('qMsg'), qSend=document.getElementById('qSend');
-  function renderQuote(){
-    var msg='السلام عليكم، أنا مهتم بتشطيب مشروعي مع Lagom Decor.\n'
-      +'نوع المكان: '+state.type+'\n'
-      +'حالة المكان: '+state.state+'\n'
-      +'المساحة التقريبية: '+state.area+'\n'
-      +'المكان: '+state.city+'\n'
-      +'ممكن أعرف الخطوة الجاية وترتيبات المعاينة؟';
-    qMsg.textContent=msg;
-    qSend.href='https://wa.me/201090729493?text='+encodeURIComponent(msg);
-  }
-  document.querySelectorAll('.chips').forEach(function(group){
-    var key=group.getAttribute('data-group');
-    group.querySelectorAll('.chip').forEach(function(chip){
-      chip.addEventListener('click',function(){
-        group.querySelectorAll('.chip').forEach(function(c){c.classList.remove('on');});
-        chip.classList.add('on');
-        state[key]=chip.textContent.trim();
-        renderQuote();
-      });
-    });
-  });
-  renderQuote();
-
-  /* admin demo (localStorage) */
-  var admin=document.getElementById('admin');
-  var heroTitle=document.getElementById('heroTitle'), heroLead=document.getElementById('heroLead');
-  var origTitle=heroTitle.innerHTML, origLead=heroLead.textContent;
-  function applySaved(){
-    try{
-      var saved=JSON.parse(localStorage.getItem('lagom-demo')||'null');
-      if(saved){
-        if(saved.title) heroTitle.textContent=saved.title;
-        if(saved.lead) heroLead.textContent=saved.lead;
-      }
-    }catch(e){}
-  }
-  applySaved();
-  document.getElementById('adminOpen').addEventListener('click',function(){
-    document.getElementById('admTitle').value=heroTitle.textContent.replace(/\s+/g,' ').trim();
-    document.getElementById('admLead').value=heroLead.textContent;
-    admin.classList.add('open');
-  });
-  document.getElementById('admClose').addEventListener('click',function(){admin.classList.remove('open');});
-  admin.addEventListener('click',function(e){ if(e.target===admin) admin.classList.remove('open'); });
-  document.getElementById('admSave').addEventListener('click',function(){
-    var t=document.getElementById('admTitle').value.trim();
-    var l=document.getElementById('admLead').value.trim();
-    if(t) heroTitle.textContent=t;
-    if(l) heroLead.textContent=l;
-    try{ localStorage.setItem('lagom-demo',JSON.stringify({title:t,lead:l})); }catch(e){}
-    admin.classList.remove('open');
-    window.scrollTo({top:0,behavior:reduced?'auto':'smooth'});
-  });
-  document.getElementById('admReset').addEventListener('click',function(){
-    heroTitle.innerHTML=origTitle; heroLead.textContent=origLead;
-    try{ localStorage.removeItem('lagom-demo'); }catch(e){}
-    admin.classList.remove('open');
-  });
-})();
+const WA="201090729493";
+const services=[
+ ["تشطيب شقق","assets/svc-apartment.webp","شقتك من الطوب للمفتاح: تأسيس وتشطيب كامل بذوق هادي وتفاصيل مدروسة في كل ركن."],
+ ["تشطيب فلل","assets/svc-villa.webp","فلل بتشطيب داخلي وخارجي يليق بحجمها، من الواجهة لحد آخر غرفة."],
+ ["تشطيب محلات","assets/svc-shop.webp","محل يشد العميل من أول نظرة: واجهة وإضاءة وتوزيع يبيع قبل ما تتكلم."],
+ ["واجهات ومداخل وبوابات","assets/svc-facade.webp","واجهة ومدخل وبوابة يدوّا انطباع فخم عن المكان من الشارع."],
+ ["جبس بورد وديكورات","assets/svc-gypsum.webp","أسقف جبس بورد وإضاءة مخفية وديكورات حوائط ترفع شكل المكان كله."],
+ ["ديكور داخلي","assets/svc-interior.webp","تنسيق ألوان وخامات وإضاءة يخلي المكان مريح وشيك في نفس الوقت."]
+];
+const sg=document.getElementById("serviceGrid");
+services.forEach((s,i)=>{
+ const msg=encodeURIComponent("مساء الخير، عايز أطلب سعر خدمة: "+s[0]+" من Lagom Decor");
+ sg.insertAdjacentHTML("beforeend",
+ `<article class="card reveal"><figure data-zoom="${s[1]}" data-cap="${s[0]} — صورة توضيحية"><img src="${s[1]}" alt="${s[0]} — صورة توضيحية" width="960" height="720" loading="lazy" decoding="async"><span class="tag">صورة توضيحية</span><span class="snum">0${i+1}</span></figure>
+ <div class="body"><h3>${s[0]}</h3><p>${s[2]}</p><a class="btn btn-b" target="_blank" rel="noopener" href="https://wa.me/${WA}?text=${msg}">اطلب سعر</a></div></article>`);
+});
+const gallery=[
+ ["assets/hero-living.webp","ريسبشن مشطّب"],
+ ["assets/gal-barber.webp","تشطيب محلات وصالونات"],
+ ["assets/svc-facade.webp","واجهات ومداخل"],
+ ["assets/svc-gypsum.webp","جبس بورد وإضاءة"],
+ ["assets/svc-interior.webp","ديكور داخلي"],
+ ["assets/hero-living2.webp","صالات واسعة"]
+];
+const gr=document.getElementById("galleryRow");
+function galFigure(src,cap){
+ const f=document.createElement("figure");
+ f.dataset.zoom=src;f.dataset.cap=cap+" — صورة توضيحية";
+ f.innerHTML=`<img src="${src}" alt="${cap} — صورة توضيحية" width="960" height="720" loading="lazy" decoding="async"><figcaption>${cap} · صورة توضيحية</figcaption>`;
+ f.onclick=()=>openLB(src,cap+" — صورة توضيحية");
+ return f;
+}
+gallery.forEach(g=>gr.appendChild(galFigure(g[0],g[1])));
+const burger=document.getElementById("burger"),menu=document.getElementById("menu");
+burger.onclick=()=>{const o=menu.classList.toggle("open");burger.setAttribute("aria-expanded",o);burger.textContent=o?"✕":"☰"};
+menu.querySelectorAll("a").forEach(a=>a.onclick=()=>{menu.classList.remove("open");burger.textContent="☰";burger.setAttribute("aria-expanded","false")});
+const slides=[...document.querySelectorAll("#slides img")],dots=[...document.querySelectorAll("#dots span")];
+let cur=0;const reduced=matchMedia("(prefers-reduced-motion: reduce)").matches;
+if(!reduced)setInterval(()=>{slides[cur].classList.remove("on");dots[cur].classList.remove("on");cur=(cur+1)%slides.length;slides[cur].classList.add("on");dots[cur].classList.add("on")},5200);
+const lb=document.getElementById("lightbox"),lbImg=document.getElementById("lbImg"),lbCap=document.getElementById("lbCap");
+function openLB(src,cap){lbImg.src=src;lbCap.textContent=cap||"";lb.classList.add("open")}
+document.querySelectorAll("[data-zoom]").forEach(el=>{if(!el.onclick)el.onclick=()=>openLB(el.dataset.zoom,el.dataset.cap)});
+document.getElementById("lbClose").onclick=()=>lb.classList.remove("open");
+lb.onclick=e=>{if(e.target===lb)lb.classList.remove("open")};
+document.addEventListener("keydown",e=>{if(e.key==="Escape"){lb.classList.remove("open");modal.classList.remove("open")}});
+document.getElementById("quoteForm").onsubmit=e=>{
+ e.preventDefault();
+ const v=id=>document.getElementById(id).value.trim();
+ let lines=["مساء الخير، عايز أطلب سعر مشروع من Lagom Decor","نوع الوحدة: "+v("qType")];
+ if(v("qArea"))lines.push("المساحة التقريبية: "+v("qArea"));
+ if(v("qCity"))lines.push("المدينة: "+v("qCity"));
+ lines.push("حالة الوحدة: "+v("qState"));
+ if(v("qDetails"))lines.push("تفاصيل: "+v("qDetails"));
+ open("https://wa.me/"+WA+"?text="+encodeURIComponent(lines.join("\n")),"_blank");
+};
+/* ---- demo admin (localStorage only) ---- */
+const modal=document.getElementById("adminModal"),titleEl=document.getElementById("heroTitle"),
+ adminTitle=document.getElementById("adminTitle"),heroImg=document.getElementById("heroImg"),
+ addedList=document.getElementById("addedList");
+const KEY="lagom2-demo";
+function loadDemo(){try{return JSON.parse(localStorage.getItem(KEY))||{}}catch(e){return{}}}
+function saveDemo(d){try{localStorage.setItem(KEY,JSON.stringify(d))}catch(e){alert("الصورة كبيرة على الحفظ التجريبي على الجهاز — جرّب صورة أصغر.")}}
+let demo=loadDemo();
+function applyDemo(){
+ if(demo.title)titleEl.textContent=demo.title;
+ if(demo.hero)heroImg.src=demo.hero;
+ document.querySelectorAll(".gal-added").forEach(el=>el.remove());
+ (demo.added||[]).forEach(it=>{const f=galFigure(it.src,it.cap||"من أعمالنا");f.classList.add("gal-added");gr.appendChild(f)});
+ renderAdded();
+}
+function renderAdded(){
+ addedList.innerHTML="";
+ (demo.added||[]).forEach((it,i)=>{
+  const d=document.createElement("div");d.className="it";
+  d.innerHTML=`<img src="${it.src}" alt=""><span>${it.cap||"صورة مضافة"}</span>`;
+  const b=document.createElement("button");b.type="button";b.textContent="حذف";
+  b.onclick=()=>{demo.added.splice(i,1);saveDemo(demo);applyDemo()};
+  d.appendChild(b);addedList.appendChild(d);
+ });
+}
+function readImg(file,cb){
+ if(!file)return cb(null);
+ const img=new Image(),url=URL.createObjectURL(file);
+ img.onload=()=>{const s=Math.min(1,960/img.width),c=document.createElement("canvas");
+  c.width=Math.round(img.width*s);c.height=Math.round(img.height*s);
+  c.getContext("2d").drawImage(img,0,0,c.width,c.height);
+  URL.revokeObjectURL(url);cb(c.toDataURL("image/jpeg",.82))};
+ img.onerror=()=>cb(null);img.src=url;
+}
+document.getElementById("adminBtn").onclick=()=>{adminTitle.value=titleEl.textContent.trim();renderAdded();modal.classList.add("open")};
+document.getElementById("adminClose").onclick=()=>modal.classList.remove("open");
+modal.onclick=e=>{if(e.target===modal)modal.classList.remove("open")};
+document.getElementById("adminReset").onclick=()=>{localStorage.removeItem(KEY);location.reload()};
+document.getElementById("adminSave").onclick=()=>{
+ if(adminTitle.value.trim())demo.title=adminTitle.value.trim();
+ const hf=document.getElementById("adminHeroImg").files[0];
+ const gf=document.getElementById("adminGalImg").files[0];
+ const cap=document.getElementById("adminGalCap").value.trim();
+ readImg(hf,h=>{if(h)demo.hero=h;
+  readImg(gf,g=>{if(g){demo.added=demo.added||[];demo.added.push({src:g,cap:cap||"من أعمالنا"})}
+   saveDemo(demo);applyDemo();modal.classList.remove("open")})});
+};
+applyDemo();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.1});
+document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
 </script>
 </body>
 </html>
