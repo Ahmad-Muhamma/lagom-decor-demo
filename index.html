@@ -87,10 +87,34 @@ section{padding-block:76px}
 .quote{background:linear-gradient(150deg,#2e2414,#171208);color:#f6efe1;border-radius:32px;padding:clamp(26px,5vw,52px)}
 .quote h2{font-size:clamp(1.8rem,5vw,2.7rem);font-weight:800;line-height:1.3}
 .quote p{color:#d6c6a6;margin-block:12px 28px;max-width:62ch}
-form{display:grid;gap:16px}
+form{display:grid;gap:16px;position:relative}
 label{font-weight:500;font-size:.95rem;display:grid;gap:8px}
 input,select,textarea{font-family:inherit;font-size:1rem;min-height:54px;padding:13px 16px;border-radius:16px;border:1.5px solid #55452a;background:#261d10;color:#fff;width:100%}
 textarea{min-height:96px;resize:vertical}
+.verify{display:grid;grid-template-columns:30px 1fr auto;align-items:center;column-gap:12px;row-gap:2px;background:var(--paper);color:var(--ink);border:1.5px solid var(--line);border-radius:18px;padding:14px 18px;min-height:72px;cursor:pointer;user-select:none}
+.verify input{appearance:none;-webkit-appearance:none;width:30px;height:30px;min-height:30px;flex:none;margin:0;padding:0;border:2px solid #b9a888;border-radius:9px;background:#fff;cursor:pointer;display:grid;place-items:center;position:relative;transition:background .2s,border-color .2s}
+.verify input:checked{background:var(--brass);border-color:var(--brass)}
+.verify input:checked::after{content:"✓";color:#fff;font-weight:800;font-size:1.05rem;line-height:1}
+.verify input.verifying{border-color:var(--brass);background:#fff}
+.verify input.verifying::after{content:"";width:16px;height:16px;border-radius:50%;border:2.5px solid var(--line);border-top-color:var(--brass);animation:vspin .7s linear infinite}
+@keyframes vspin{to{transform:rotate(360deg)}}
+.verify .vt{line-height:1.5;min-width:0}
+.verify .vt b{display:block;font-size:1rem;white-space:nowrap}
+.verify .vt span{color:var(--mut);font-size:.85rem}
+.verify .vshield{color:var(--brass-d);display:grid;place-items:center}
+.verify .vstate{grid-column:2;font-size:.82rem;font-weight:700;color:var(--brass-d)}
+.verify.done{border-color:#c9a959;background:#fdf6e3}
+.btn:disabled{opacity:.45;cursor:not-allowed;transform:none!important}
+.hp{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;opacity:0;pointer-events:none}
+.form-msg{display:none;border-radius:14px;padding:12px 16px;font-size:.95rem;font-weight:500}
+.form-msg.show{display:block}
+.quote .form-msg{background:rgba(227,192,122,.16);border:1px solid rgba(227,192,122,.55);color:#f6ecd7}
+.security-strip{margin-top:18px;background:#2c2417;border:1px solid #453823;border-radius:var(--radius);padding:24px 28px;display:flex;gap:18px;align-items:flex-start}
+.security-strip .ic{flex:none;color:#e3c07a;display:grid;place-items:center;margin-top:4px}
+.security-strip h3{font-size:1.25rem;margin-bottom:6px}
+.security-strip p{color:#cfc0a4}
+.admin-gate{border:1.5px solid var(--line);border-radius:18px;padding:18px;background:#fffdf8}
+.admin-gate .verify{margin-bottom:14px}
 .steps{display:grid;gap:18px}
 .step{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:26px}
 .dark .step{background:#2c2417;border-color:#453823}
@@ -225,7 +249,15 @@ footer button{background:none;border:0;color:#b3a17e;font-family:inherit;font-si
     </select></label>
    <label class="full">تفاصيل إضافية
     <textarea id="qDetails" placeholder="أي تفاصيل عن الشغل المطلوب أو الموعد اللي يناسبك للمعاينة"></textarea></label>
-   <button class="btn btn-b full" type="submit" style="width:100%">ابعت طلب السعر على واتساب</button>
+   <div class="hp" aria-hidden="true"><label>سيب الحقل ده فاضي<input id="qWebsite" name="website" type="text" tabindex="-1" autocomplete="off"></label></div>
+   <label class="verify full" for="qVerify">
+    <input id="qVerify" type="checkbox" aria-describedby="qVerifyState">
+    <span class="vt"><b>أنا لست روبوتًا</b><span>تحقق بشري سريع — حماية من الرسائل الآلية والسبام</span></span>
+    <span class="vshield" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></span>
+    <span class="vstate" id="qVerifyState" role="status">غير مُتحقق</span>
+   </label>
+   <div class="form-msg full" id="qMsg" role="alert"></div>
+   <button class="btn btn-b full" id="qSubmit" type="submit" style="width:100%" disabled>ابعت طلب السعر على واتساب</button>
   </form>
  </div>
 </div></section>
@@ -266,6 +298,11 @@ footer button{background:none;border:0;color:#b3a17e;font-family:inherit;font-si
   <article class="card reveal"><div class="body"><div class="ic"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#e3c07a" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3z"/></svg></div><h3>دومين واستضافة باسمك</h3><p>اسم الموقع والاستضافة بيتسجّلوا باسمك إنت، فالموقع عنوانه ثابت وملكك مهما اتغيّر اللي بيطوّره.</p></div></article>
   <article class="card reveal"><div class="body"><div class="ic"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#e3c07a" stroke-width="1.7"><circle cx="8" cy="15" r="5"/><path d="M11.5 11.5L21 2M16 7l3 3M13.5 9.5l2.5 2.5"/></svg></div><h3>الموقع ملكك بالكامل</h3><p>بتستلم الموقع كامل بصوره وملفاته، تقدر تعدّل عليه أو تديه لأي مطوّر بعد كده — مفيش حاجة محبوسة عند حد.</p></div></article>
  </div>
+ <div class="security-strip reveal">
+  <span class="ic" aria-hidden="true"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></span>
+  <div><h3>حماية من البوتات والاختراق</h3>
+  <p>طلب السعر ودخول لوحة التحكم محميين بتحقق بشري ضد الرسائل الآلية. وفي الموقع النهائي على استضافتك بيتفعّل تحقق Cloudflare Turnstile الحقيقي، مع كلمة سر قوية وحدّ لمحاولات الدخول ونسخ احتياطي دوري — العينة دي بتعرض تجربة التحقق بس.</p></div>
+ </div>
 </div></section>
 
 <section id="faq"><div class="wrap">
@@ -276,6 +313,7 @@ footer button{background:none;border:0;color:#b3a17e;font-family:inherit;font-si
  <details><summary>بتشطّبوا من الطوب ولا تجديد بس؟</summary><p>الاتنين: تشطيب كامل من الطوب للمفتاح للشقق والفلل والمحلات، وكمان تجديد وتعديل وتشطيب جزئي زي الواجهات والجبس بورد والديكور الداخلي.</p></details>
  <details><summary>مين اللي بينفّذ الشغل؟</summary><p>المهندس هادي أشرف بينفّذ وبيشرف على الشغل بنفسه، ففيه مسؤول واحد قدامك عن كل مرحلة من المعاينة للتسليم.</p></details>
  <details><summary>أقدر أعدّل صور الموقع بنفسي بعد ما يخلص؟</summary><p>أيوه، الموقع النهائي فيه لوحة تحكم تضيف وتشيل منها صور أعمالك وتعدّل العناوين بنفسك، والدومين والاستضافة بيكونوا باسمك والموقع ملكك بالكامل.</p></details>
+ <details><summary>الموقع محمي من الاختراق والرسائل الآلية؟</summary><p>أيوه، طلب السعر ودخول لوحة التحكم عليهم تحقق بشري بيوقف البوتات والسبام. وفي الموقع النهائي على الاستضافة بيتفعّل تحقق Cloudflare Turnstile الحقيقي مع كلمة سر قوية وحدّ لمحاولات الدخول ونسخ احتياطي دوري.</p></details>
 </div></section>
 
 <section id="contact" class="dark"><div class="wrap">
@@ -305,6 +343,16 @@ footer button{background:none;border:0;color:#b3a17e;font-family:inherit;font-si
  <div class="modal-box">
   <h3>لوحة تحكم تجريبية</h3>
   <p>دي نسخة تجريبية لعرض الفكرة بس: تعديلاتك بتتحفظ على جهازك إنت فقط. في الموقع النهائي اللوحة بتكون على الاستضافة بقاعدة بيانات، فأي صورة تضيفها أو تشيلها بتظهر لكل الزوار — والدومين والاستضافة باسمك.</p>
+  <div class="admin-gate" id="adminGate">
+   <label class="verify" for="aVerify">
+    <input id="aVerify" type="checkbox" aria-describedby="aVerifyState">
+    <span class="vt"><b>أنا لست روبوتًا</b><span>تحقق بشري قبل الدخول — حماية من محاولات الاختراق الآلية</span></span>
+    <span class="vshield" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></span>
+    <span class="vstate" id="aVerifyState" role="status">غير مُتحقق</span>
+   </label>
+   <button class="btn btn-b" id="adminLogin" type="button" style="width:100%" disabled>دخول لوحة التحكم</button>
+  </div>
+  <div id="adminControls" hidden>
   <label>عنوان الواجهة<input id="adminTitle" type="text"></label>
   <label style="margin-top:14px">صورة الواجهة الأولى<input id="adminHeroImg" type="file" accept="image/*"></label>
   <label style="margin-top:14px">إضافة صورة للمعرض<input id="adminGalImg" type="file" accept="image/*"></label>
@@ -315,6 +363,7 @@ footer button{background:none;border:0;color:#b3a17e;font-family:inherit;font-si
    <button class="btn btn-dark" id="adminClose" type="button">إغلاق</button>
   </div>
   <div class="row"><button class="btn" id="adminReset" type="button" style="border-color:var(--line);background:#fff">استرجاع النسخة الأصلية</button></div>
+  </div>
  </div>
 </div>
 <script>
@@ -363,8 +412,40 @@ document.querySelectorAll("[data-zoom]").forEach(el=>{if(!el.onclick)el.onclick=
 document.getElementById("lbClose").onclick=()=>lb.classList.remove("open");
 lb.onclick=e=>{if(e.target===lb)lb.classList.remove("open")};
 document.addEventListener("keydown",e=>{if(e.key==="Escape"){lb.classList.remove("open");modal.classList.remove("open")}});
+/* ---- human verification (demo UX; real Turnstile activates on final hosting) ---- */
+const formLoadedAt=Date.now();
+function setupVerify(boxId,stateId,btnId){
+ const box=document.getElementById(boxId),state=document.getElementById(stateId),btn=document.getElementById(btnId);
+ let timer=null;
+ box.addEventListener("change",()=>{
+  clearTimeout(timer);
+  box.classList.remove("verifying");box.closest(".verify").classList.remove("done");
+  if(!box.checked){state.textContent="غير مُتحقق";btn.disabled=true;return}
+  box.disabled=true;box.classList.add("verifying");state.textContent="جارٍ التحقق…";btn.disabled=true;
+  timer=setTimeout(()=>{
+   box.classList.remove("verifying");box.disabled=false;
+   box.closest(".verify").classList.add("done");
+   state.textContent="تم التحقق ✓";btn.disabled=false;
+  },reduced?60:750);
+ });
+ return box;
+}
+const qVerify=setupVerify("qVerify","qVerifyState","qSubmit");
+const aVerify=setupVerify("aVerify","aVerifyState","adminLogin");
+function resetVerify(box,stateId,btnId){
+ box.checked=false;box.disabled=false;box.classList.remove("verifying");
+ box.closest(".verify").classList.remove("done");
+ document.getElementById(stateId).textContent="غير مُتحقق";
+ document.getElementById(btnId).disabled=true;
+}
 document.getElementById("quoteForm").onsubmit=e=>{
  e.preventDefault();
+ const msg=document.getElementById("qMsg");
+ const block=t=>{msg.textContent=t;msg.classList.add("show")};
+ msg.classList.remove("show");
+ if(document.getElementById("qWebsite").value){block("تم إيقاف الإرسال لحمايتك من الرسائل الآلية.");return}
+ if(!qVerify.checked||document.getElementById("qSubmit").disabled){block("فعّل التحقق البشري «أنا لست روبوتًا» قبل الإرسال.");return}
+ if(Date.now()-formLoadedAt<3000){block("استنى ثواني بسيطة وراجع بياناتك، وبعدين ابعت — ده جزء من الحماية من البوتات.");return}
  const v=id=>document.getElementById(id).value.trim();
  let lines=["مساء الخير، عايز أطلب سعر مشروع من Lagom Decor","نوع الوحدة: "+v("qType")];
  if(v("qArea"))lines.push("المساحة التقريبية: "+v("qArea"));
@@ -407,7 +488,18 @@ function readImg(file,cb){
   URL.revokeObjectURL(url);cb(c.toDataURL("image/jpeg",.82))};
  img.onerror=()=>cb(null);img.src=url;
 }
-document.getElementById("adminBtn").onclick=()=>{adminTitle.value=titleEl.textContent.trim();renderAdded();modal.classList.add("open")};
+document.getElementById("adminBtn").onclick=()=>{
+ adminTitle.value=titleEl.textContent.trim();renderAdded();
+ resetVerify(aVerify,"aVerifyState","adminLogin");
+ document.getElementById("adminGate").hidden=false;
+ document.getElementById("adminControls").hidden=true;
+ modal.classList.add("open");
+};
+document.getElementById("adminLogin").onclick=()=>{
+ if(!aVerify.checked)return;
+ document.getElementById("adminGate").hidden=true;
+ document.getElementById("adminControls").hidden=false;
+};
 document.getElementById("adminClose").onclick=()=>modal.classList.remove("open");
 modal.onclick=e=>{if(e.target===modal)modal.classList.remove("open")};
 document.getElementById("adminReset").onclick=()=>{localStorage.removeItem(KEY);location.reload()};
